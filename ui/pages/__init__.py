@@ -50,6 +50,7 @@ def _extract_context(args, kwargs):
         elif summary is None and hasattr(a, "asset_results"):
             summary = a
         elif data_source is None and isinstance(a, str):
+            print("")
             data_source = a
 
     if data_source is None:
